@@ -4,7 +4,7 @@ Time Log
 **2/17/16**
 
 *9:30AM-10:30AM*
--All group members; initial plan for class hierarchy using composition and inheritance to implement Breaking Blue. Goals before next meeting: Carryover from 2/16.
+- All group members; initial plan for class hierarchy using composition and inheritance to implement Breaking Blue. Goals before next meeting: Carryover from 2/16.
 
 **2/16/16**
 
