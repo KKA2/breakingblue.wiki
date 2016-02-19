@@ -1,6 +1,6 @@
-Time Log
---------
+#Time Log
 
+##Group
 **2/17/16**
 
 *9:30AM-10:30AM*
@@ -10,3 +10,12 @@ Time Log
 
 *4:00PM-6:00PM*
 - All group members; project proposal. Decided on project format and basic design. Plan to make a multi-stage 2-D  action/adventure game. Waiting for feedback before proceeding. Goals before next meeting: Research OpenGL and install needed software on individual machines.
+
+##Individual
+#####*Ann Keenan*
+
+**2/18/16** - *2.5 hours*
+- Learning STL through [tutorial]
+
+
+[tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
