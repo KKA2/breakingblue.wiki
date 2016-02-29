@@ -1,5 +1,5 @@
 # Lab Eight Milestones
-_ ##### Kate Barlock, Kat Herring, Ann Keenan_
+_ Kate Barlock, Kat Herring, Ann Keenan_
 ## Rubric:
 ##### Work on Tutorial (7hrs estimate total)
 * Deliverable: Stick figure that can walk (10pts)
