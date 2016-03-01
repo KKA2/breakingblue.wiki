@@ -14,6 +14,9 @@
 ##Individual
 #####*Ann Keenan*
 
+**2/29/16** - *2 hours*
+- Working through STL tutorial and experimenting with movement
+
 **2/18/16** - *2.5 hours*
 - Learning STL through [tutorial]
 
