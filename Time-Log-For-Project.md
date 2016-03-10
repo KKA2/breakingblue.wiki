@@ -22,3 +22,7 @@
 
 
 [tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
+
+#####*Kat Herring*
+**3/9/16 - *1 hour*
+- Started on SDL tutorials
