@@ -26,3 +26,12 @@
 #####*Kat Herring*
 **3/9/16** - *1 hour*
 - Started on SDL tutorials
+
+#####*Kate Barlock*
+**3/10/16-3/11/16** - *2.5 hours*
+- Worked through first 1/5 of Lazyfoo tutorials
+
+**3/14/16** - *2.5 hours*
+- Started on animation/movement Lazyfoo tutorials
+
+
