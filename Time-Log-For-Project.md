@@ -13,6 +13,8 @@
 
 ##Individual
 #####*Ann Keenan*
+**3/12/16** - *4 hours*
+- Focused on creating a more object-oriented approach and added sound effects/music with SDL_mixer
 
 **2/29/16** - *2 hours*
 - Worked through STL tutorial and experimented with movement
