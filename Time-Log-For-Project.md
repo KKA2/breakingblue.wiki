@@ -11,6 +11,12 @@
 *4:00PM-6:00PM*
 - All group members; project proposal. Decided on project format and basic design. Plan to make a multi-stage 2-D  action/adventure game. Waiting for feedback before proceeding. Goals before next meeting: Research OpenGL and install needed software on individual machines.
 
+**3/14/16**
+
+*10:00PM-11:00PM*
+- All group members; discussed progress on project over break and work through tutorial. Wrote and submitted progress report. Goals before next meeting: finish individual work on Lab 8.
+
+
 ##Individual
 #####*Ann Keenan*
 **3/12/16** - *4 hours*
@@ -28,6 +34,9 @@
 #####*Kat Herring*
 **3/9/16** - *1 hour*
 - Started on SDL tutorials
+
+**3/13/16** - *2 hours*
+- SDL tutorials and work on animation for project
 
 #####*Kate Barlock*
 **3/10/16-3/11/16** - *2.5 hours*
