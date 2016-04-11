@@ -38,6 +38,9 @@
 **3/13/16** - *2 hours*
 - SDL tutorials and work on animation for project
 
+**4/11/16** - *8 hours*
+- Fix local issues with libraries; work on side-scrolling and level 1 foreground.
+
 #####*Kate Barlock*
 **3/10/16-3/11/16** - *2.5 hours*
 - Worked through first 1/5 of Lazyfoo tutorials
