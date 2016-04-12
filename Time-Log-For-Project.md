@@ -31,6 +31,23 @@
 **2/18/16** - *2.5 hours*
 - Learned STL through [tutorial]
 
+**4/6/2016** - *5 hours*
+- Create stickman sprite sheets for animation: running, jumping, standing
+- Add user-controlled functionality to stickman and display animation accordingly
+
+**4/10/2016** - *3 hours*
+- Format files from deliverable to correlate with project
+- Add Levels class as an abstract class and create an inheritance hierarchy with Level1 class
+
+**4/11/2016** - *5 hours*
+- Create rolling animation sprite sheet
+- Add rolling functionality to gameplay
+- Fix foreground image display and consolidate all merge conflicts
+
+**4/12/2016** - *5 hours*
+- Fix jumping animation to fall to the nearest floor
+- Adjust floor detection
+- Update all formatting to unify content
 
 [tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
 
