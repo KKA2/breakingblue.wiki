@@ -71,7 +71,7 @@
 **3/14/16** - *2.5 hours*
 - Started on animation/movement Lazyfoo tutorials
 
-**3/20/16 - 3/21/16 ** - *2 hours*
+**3/20/16 - 3/21/16** - *2 hours*
 - Finished deliverable in which sprite runs left/right, and stays in standing pose when not moving
 
 
