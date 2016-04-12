@@ -31,8 +31,11 @@
 **2/18/16** - *2.5 hours*
 - Learned STL through [tutorial]
 
+**3/17/16** - *2 hours*
+- Debug files to eliminate memory leaks
+
 **4/6/2016** - *5 hours*
-- Create stickman sprite sheets for animation: running, jumping, standing
+- Update and create stickman sprite sheets for animation: running, jumping, standing
 - Add user-controlled functionality to stickman and display animation accordingly
 
 **4/10/2016** - *3 hours*
