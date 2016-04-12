@@ -16,6 +16,9 @@
 *10:00PM-11:00PM*
 - All group members; discussed progress on project over break and work through tutorial. Wrote and submitted progress report. Goals before next meeting: finish individual work on Lab 8.
 
+**4/11/16**
+*8:00PM-10:00PM*
+- Ann & Kat; debugging camera, start on checkGround
 
 ##Individual
 #####*Ann Keenan*
@@ -39,7 +42,7 @@
 - SDL tutorials and work on animation for project
 
 **4/11/16** - *8 hours*
-- Fix local issues with libraries; work on side-scrolling and level 1 foreground.
+- Fix local issues with libraries; work on side-scrolling and level 1 foreground, checkGround function.
 
 #####*Kate Barlock*
 **3/10/16-3/11/16** - *2.5 hours*
