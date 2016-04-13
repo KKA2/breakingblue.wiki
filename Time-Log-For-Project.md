@@ -53,10 +53,12 @@
 - Add rolling functionality to gameplay
 - Fix foreground image display and consolidate all merge conflicts
 
-**4/12/2016** - *5 hours*
-- Fix jumping animation to fall to the nearest floor
+**4/12/2016** - *7 hours*
+- Fix jumping animation to fall to the nearest floor and allow for early termination of jumps
+- Add sound effects to end of falling animation
 - Adjust floor detection
 - Update all formatting to unify content
+- Add kicking functionality (animation and corresponding code)
 
 [tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
 
