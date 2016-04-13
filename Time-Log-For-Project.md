@@ -75,7 +75,7 @@
 **4/11/16** - *8 hours*
 - Fix local issues with libraries; work on side-scrolling and level 1 foreground, checkGround function.
 
-**4/12/16  - *2 hours*
+**4/12/16**  - *2 hours*
 - Stick figure animations; minor adjustments to code
 
 #####*Kate Barlock*
