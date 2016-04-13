@@ -17,10 +17,12 @@
 - All group members; discussed progress on project over break and work through tutorial. Wrote and submitted progress report. Goals before next meeting: finish individual work on Lab 8.
 
 **4/11/16**
+
 *8:00PM-10:00PM*
 - Ann & Kat; debugging camera, start on checkGround
 
 **4/12/16**
+
 *11:00AM-12:15PM*
 - Ann & Kate; work on jumping animation and collision/ground detection
 
