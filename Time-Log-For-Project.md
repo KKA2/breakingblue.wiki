@@ -20,6 +20,9 @@
 *8:00PM-10:00PM*
 - Ann & Kat; debugging camera, start on checkGround
 
+**4/12/16**
+*11:00AM-12:15PM*
+- Ann & Kate; work on jumping animation and collision/ground detection
 ##Individual
 #####*Ann Keenan*
 **3/12/16** - *4 hours*
