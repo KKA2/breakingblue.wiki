@@ -26,6 +26,9 @@
 *11:00AM-12:15PM*
 - Ann & Kate; work on jumping animation and collision/ground detection
 
+*8:00PM-11:00PM*
+- Kate & Kat; collision detection
+
 ##Individual
 #####*Ann Keenan*
 **3/12/16** - *4 hours*
@@ -71,6 +74,9 @@
 
 **4/11/16** - *8 hours*
 - Fix local issues with libraries; work on side-scrolling and level 1 foreground, checkGround function.
+
+**4/12/16  - *2 hours*
+- Stick figure animations; minor adjustments to code
 
 #####*Kate Barlock*
 **3/10/16-3/11/16** - *2.5 hours*
