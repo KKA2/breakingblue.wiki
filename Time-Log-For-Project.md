@@ -89,8 +89,13 @@
 - Finished deliverable in which sprite runs left/right, and stays in standing pose when not moving
 
 **4/12/16** - *2 hours*
-- Started working on collision detection - got down basic logic
+- Started working on collision detection - finished later with Kat (see above)
 
+**4/15/16** - *2 hours*
+- drafted/sketched all level backgrounds
+
+**4/15/16 - 4/17/16** - *5 hours*
+- redrafted level 1 background, created and uploaded final background
 
 
 
