@@ -97,5 +97,8 @@
 **4/15/16 - 4/17/16** - *5 hours*
 - redrafted level 1 background, created and uploaded final background
 
+**4/18/16** - *3 hours*
+- updated collision detection and created collision response function
+
 
 
