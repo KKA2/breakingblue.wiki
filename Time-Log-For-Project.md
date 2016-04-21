@@ -63,6 +63,15 @@
 - Update all formatting to unify content
 - Add kicking functionality (animation and corresponding code)
 
+**4/20/2016** - *4 hours*
+- Fix collision detection when rolling
+- Fix camera movement to fit length of screen
+- Draw new foregrounds to allow for punching down doors
+- Refactor Level1 class to include doors and animation functionality
+- Convert functions in Levels class to virtual functions to allow for inherited classes to take precedence
+- Draw initial animation for doors vanishing
+- Fix punching animation when encountering collisions
+
 [tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
 
 #####*Kat Herring*
