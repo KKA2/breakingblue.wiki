@@ -56,7 +56,7 @@
 - Add rolling functionality to gameplay
 - Fix foreground image display and consolidate all merge conflicts
 
-**4/12/2016** - *7 hours*
+**4/12/2016** - *5 hours*
 - Fix jumping animation to fall to the nearest floor and allow for early termination of jumps
 - Add sound effects to end of falling animation
 - Adjust floor detection
