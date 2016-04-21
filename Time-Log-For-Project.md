@@ -72,6 +72,10 @@
 - Draw initial animation for doors vanishing
 - Fix punching animation when encountering collisions
 
+**3/21/16** - *2 hours*
+- Create png sprite images for doors opening
+- Add code to allow the player to punch down doors and move past the now empty location
+
 [tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
 
 #####*Kat Herring*
