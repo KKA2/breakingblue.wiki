@@ -91,6 +91,9 @@
 **4/12/16**  - *2 hours*
 - Stick figure animations; minor adjustments to code
 
+**4/22/16** - *6 hours*
+- Text on screen; debugging
+
 #####*Kate Barlock*
 **3/10/16-3/11/16** - *2.5 hours*
 - Worked through first 1/5 of Lazyfoo tutorials
