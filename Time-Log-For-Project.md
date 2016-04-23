@@ -76,6 +76,9 @@
 - Create png sprite images for doors opening
 - Add code to allow the player to punch down doors and move past the now empty location
 
+**3/22/16** - *1 hours*
+- Add comments and refactor code
+
 [tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
 
 #####*Kat Herring*
@@ -117,7 +120,7 @@
 - updated collision detection and created collision response function
 
 **4/23/16** - *1.5 hours*
-- found and mixed major collision detection bug. Now works perfectly :)
+- found and fixed major collision detection bug. Now works perfectly :)
 
 
 
