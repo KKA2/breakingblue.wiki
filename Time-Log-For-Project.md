@@ -116,5 +116,10 @@
 **4/18/16** - *3 hours*
 - updated collision detection and created collision response function
 
+**4/23/16** - *1.5 hours*
+- found and mixed major collision detection bug. Now works perfectly :)
+
+
+
 
 
