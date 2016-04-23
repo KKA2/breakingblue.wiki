@@ -122,6 +122,6 @@
 **4/22/16** - *1.5 hours*
 - found and fixed major collision detection bug.
 
-**4/23/16** - *3 hours*
+**4/23/16** - *4.5 hours*
 - worked more on collision detection (left detection still a little funky, fixing now)
 
