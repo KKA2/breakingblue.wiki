@@ -139,3 +139,6 @@ ___
 **4/23/16** - *4.5 hours*
 - worked more on collision detection (left detection still a little funky, fixing now)
 
+**4/24/16** - *5 hours*
+- made finished level2 background
+
