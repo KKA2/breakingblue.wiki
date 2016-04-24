@@ -33,6 +33,7 @@
 
 ##Individual
 ####*Ann Keenan*
+___
 **3/12/16** - *4 hours*
 - Focused on creating a more object-oriented approach and added sound effects/music with SDL_mixer
 
@@ -90,6 +91,7 @@
 [tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
 
 ####*Kat Herring*
+___
 **3/9/16** - *1 hour*
 - Started on SDL tutorials
 
@@ -109,6 +111,7 @@
 -Text animations on screen; debugging and fixing logic errors
 
 ####*Kate Barlock*
+___
 **3/10/16-3/11/16** - *2.5 hours*
 - Worked through first 1/5 of Lazyfoo tutorials
 
