@@ -79,6 +79,12 @@
 **3/22/16** - *1 hours*
 - Add comments and refactor code
 
+**3/23/16** - *6 hours*
+- Add preliminary classes for all levels
+- Create a master class of levels to allow for level changes
+- Compile and edit background music for each level
+- Revise/refactor code and add comments where necessary
+
 [tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
 
 #####*Kat Herring*
