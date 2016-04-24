@@ -1,6 +1,8 @@
 #Time Log
 
 ##Group
+*Note that most all-group communication took place via messaging applications such as GroupMe.*
+
 **2/17/16**
 
 *9:30AM-10:30AM*
@@ -102,6 +104,9 @@
 
 **4/22/16** - *6 hours*
 - Text on screen; debugging
+
+**4/23/16** - *5 hours*
+-Text animations on screen; debugging and fixing logic errors
 
 #####*Kate Barlock*
 **3/10/16-3/11/16** - *2.5 hours*
