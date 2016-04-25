@@ -88,6 +88,13 @@ ___
 - Compile and edit background music for each level
 - Revise/refactor code and add comments where necessary
 
+**3/24/16** - *6 hours*
+- Work on level 2 implementation
+- Draw foreground and draw/add door animations
+- Add flying ability and implement in levels 2/3
+- Update kicking ability
+- Add base for a menu screen, four levels, and an enemy character AI
+
 [tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
 
 ####*Kat Herring*
