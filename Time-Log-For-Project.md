@@ -95,6 +95,20 @@ ___
 - Update kicking ability
 - Add base for a menu screen, four levels, and an enemy character AI
 
+**3/25/16** - *8 hours*
+- Work on enemy AI
+- Update flying ability and fix kicking ability to collide with walls
+- Add enemy/player collision detection
+- Fix collision detection with the foreground
+- Draw maze for level 3 and add to class implementation
+
+**3/26/16** - *10 hours*
+- Add transition screens through the transition class
+- Add more sound effects and background music, update existing sound
+- Create more mazes
+- Add life points/animation to fighting sequence in fourth level
+- Debug code
+
 [tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
 
 ####*Kat Herring*
