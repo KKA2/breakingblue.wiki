@@ -33,4 +33,4 @@ $ ./main
 
 ### Known Bugs
 
-- Can fly into wall in maze levels
+- Can fly into wall
