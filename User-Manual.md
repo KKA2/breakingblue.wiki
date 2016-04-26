@@ -6,12 +6,12 @@
 
 
 ### Build directions
-1. Download package
-2. Build with makefile
+- Download package
+- Build with makefile
 ```sh
 $ make all
 ```
-3. Start game
+- Start game
 ```sh
 $ ./main
 ```
