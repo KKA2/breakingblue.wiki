@@ -117,6 +117,9 @@ ___
 **4/23/16** - *5 hours*
 -Text animations on screen; debugging and fixing logic errors
 
+**4/25** - *5 hours*
+-Finish text; debugging
+
 ####*Kate Barlock*
 ___
 **3/10/16-3/11/16** - *2.5 hours*
