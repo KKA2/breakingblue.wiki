@@ -1,1 +1,1 @@
-Welcome to the redvblue wiki!
+Welcome to the **Breaking Blue** wiki!
