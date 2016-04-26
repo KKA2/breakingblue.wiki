@@ -88,7 +88,7 @@ ___
 - Compile and edit background music for each level
 - Revise/refactor code and add comments where necessary
 
-**3/24/16** - *6 hours*
+**3/24/16** - *7 hours*
 - Work on level 2 implementation
 - Draw foreground and draw/add door animations
 - Add flying ability and implement in levels 2/3
