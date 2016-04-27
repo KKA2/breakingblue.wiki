@@ -36,5 +36,4 @@ $ ./main
 
 ### Known Bugs
 
-- Can fly into wall
 - Can sometimes glitch through floors when rolling
