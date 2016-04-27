@@ -102,10 +102,12 @@ ___
 - Fix collision detection with the foreground
 - Draw maze for level 3 and add to class implementation
 
-**3/26/16** - *10 hours*
-- Add transition screens through the transition class
+**3/26/16** - *12 hours*
+- Add transition screens
 - Add more sound effects and background music, update existing sound
-- Create more mazes
+- Fix flying collision detection
+- Work on enemy AI
+- Create more mazes/update images to fit background
 - Add life points/animation to fighting sequence in fourth level
 - Debug code
 
