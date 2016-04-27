@@ -6,6 +6,9 @@
 
 
 ### Build directions
+- Ensure all needed libraries installed.
+-- Requires SDL2, SDL2_image and SDL_mixer
+
 - Download package
 - Build with makefile
 ```sh
