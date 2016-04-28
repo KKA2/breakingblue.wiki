@@ -111,10 +111,12 @@ ___
 - Add life points/animation to fighting sequence in fourth level
 - Debug code
 
-**3/27/16** - *5 hours*
+**3/27/16** - *9 hours*
 - Update tutorial text for all levels
-- Create intro images and music for intro/outro
-- Refactor code for Text/Level classes
+- Create and recolor/design the outro and intro images and music
+- Outro class/animation
+- Debug and correct any errors in logic
+- Refactor code for Text/Level/Intro classes
 
 [tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
 
@@ -172,4 +174,3 @@ ___
 
 **4/24/16** - *5 hours*
 - made finished level2 background
-
