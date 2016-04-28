@@ -12,7 +12,7 @@
 - Download package
 [breakingBlue.tar.gz](https://github.com/KKA2/breakingblue/blob/master/breakingBlue.tar.gz)
 
--Unpack archive
+- Unpack archive
 ```sh
 $ tar -xzvf breakingBlue.tar.gz
 ```
