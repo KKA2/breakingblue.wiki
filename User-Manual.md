@@ -10,6 +10,13 @@
 -- Requires SDL2, SDL2_image and SDL_mixer
 
 - Download package
+[breakingBlue.tar.gz](https://github.com/KKA2/breakingblue/blob/master/breakingBlue.tar.gz)
+
+-Unpack archive
+```sh
+$ tar -xzvf breakingBlue.tar.gz
+```
+
 - Build with makefile
 ```sh
 $ make all
