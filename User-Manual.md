@@ -44,4 +44,3 @@ $ ./main
 ### Known Bugs
 
 - Can sometimes glitch through floors when rolling
-- Enemy collision detects general vicinity over exact pixels
