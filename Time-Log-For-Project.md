@@ -38,10 +38,10 @@ ___
 - Focused on creating a more object-oriented approach and added sound effects/music with SDL_mixer
 
 **2/29/16** - *2 hours*
-- Worked through STL tutorial and experimented with movement
+- Worked through SDL tutorial and experimented with movement
 
 **2/18/16** - *2.5 hours*
-- Learned STL through [tutorial]
+- Learned SDL through [tutorial]
 
 **3/17/16** - *2 hours*
 - Debug files to eliminate memory leaks
