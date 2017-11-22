@@ -1,6 +1,7 @@
-#Time Log
+# Time Log
 
-##Group
+## Group
+
 *Note that most all-group communication took place via messaging applications such as GroupMe.*
 
 **2/17/16**
@@ -31,8 +32,9 @@
 *8:00PM-11:00PM*
 - Kate & Kat; collision detection
 
-##Individual
-####*Ann Keenan*
+## Individual
+
+#### *Ann Keenan*
 ___
 **3/12/16** - *4 hours*
 - Focused on creating a more object-oriented approach and added sound effects/music with SDL_mixer
@@ -121,7 +123,7 @@ ___
 
 [tutorial]:http://lazyfoo.net/tutorials/SDL/index.php
 
-####*Kat Herring*
+#### *Kat Herring*
 ___
 **3/9/16** - *1 hour*
 - Started on SDL tutorials
@@ -147,7 +149,7 @@ ___
 **4/27/16** - *4 hours*
 -Introduction; misc. final tweaks/modifications
 
-####*Kate Barlock*
+#### *Kate Barlock*
 ___
 **3/10/16-3/11/16** - *2.5 hours*
 - Worked through first 1/5 of Lazyfoo tutorials
